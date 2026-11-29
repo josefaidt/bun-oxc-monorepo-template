@@ -82,10 +82,19 @@
     ]
   },
   "enabledPlugins": {
+    "all@josefaidt-skills": true,
     "writing@josefaidt-skills": true,
+    "answering@josefaidt-skills": true,
     "typescript@josefaidt-skills": true,
     "design@josefaidt-skills": true,
-    "agents@josefaidt-skills": true
+    "review@josefaidt-skills": true,
+    "agents@josefaidt-skills": true,
+    "learn-mcp-apps@josefaidt-skills": true,
+    "issues@josefaidt-skills": true,
+    "deploys@josefaidt-skills": true,
+    "impeccable@josefaidt-skills": true,
+    "emil-kowalski@josefaidt-skills": true,
+    "okf@josefaidt-skills": true
   },
   "extraKnownMarketplaces": {
     "josefaidt-skills": {
