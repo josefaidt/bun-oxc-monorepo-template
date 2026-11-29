@@ -16,11 +16,10 @@ The skills are Claude Code plugins from the `josefaidt-skills` marketplace in [j
 
 ```sh
 claude plugin marketplace add josefaidt/skills
-claude plugin install writing@josefaidt-skills --scope project
-claude plugin install typescript@josefaidt-skills --scope project
-claude plugin install design@josefaidt-skills --scope project
-claude plugin install agents@josefaidt-skills --scope project
+claude plugin install all@josefaidt-skills --scope project
 ```
+
+`all` installs every plugin in the marketplace, including the upstream `impeccable`, `emil-kowalski`, and `okf` plugins.
 
 Load the matching skill before starting the work it covers.
 
@@ -29,10 +28,26 @@ Load the matching skill before starting the work it covers.
 | `typescript:writing-typescript` | Writing or reviewing any TypeScript |
 | `typescript:new-typescript-package` | Adding a workspace package or app |
 | `typescript:monorepo` | Deciding where code belongs, or adding or upgrading a dependency |
+| `typescript:styling-ui` | Styling any UI, or writing a test that finds an element |
 | `writing:writing-prose` | Writing any prose, such as a README, an issue, or a pull request body |
 | `design:domain-modeling` | Naming or renaming a domain concept, or editing `GLOSSARY.md` or an ADR |
+| `review:setup-docs-workflow` | Setting up or checking how features are specified and approved |
+| `review:coding-standards` | Adding, changing, or retiring a rule in `CODING_STANDARDS.md` |
+| `review:reviewing-behavior` | Checking an RFC's behavior or a PRD before the maintainer reads it |
+| `review:reviewing-code` | Reviewing a diff or pull request |
+| `review:reviewing-design` | Reviewing a design document before cutting tasks from it |
+| `answering:answering-with-sources` | Answering a question whose answer depends on docs, specs, or code |
+| `issues:new-github-repo` | Setting up or checking the GitHub repository's settings and labels |
+| `issues:filing-issues` | Filing, editing, closing, or auditing an issue |
+| `issues:addressing-issues` | Carrying one issue to a reviewed pull request |
+| `issues:coordinating-sessions` | Running a milestone's issues across several sessions |
+| `deploys:deploying-with-alchemy` | Changing how the repository deploys to Cloudflare with Alchemy |
+| `learn-mcp-apps:learn-mcp-apps` | Building or debugging an MCP App |
+| `okf:okf-open-knowledge-format` | Validating the docs bundle, or converting existing docs to OKF |
+| `impeccable:impeccable` | Designing, polishing, or critiquing UI |
+| `emil-kowalski:*`, such as `emil-kowalski:animate` | Adding or reviewing animation, gestures, or interface polish |
 
-`agents:retro` runs only when the user invokes it by name, and codifies what a session taught into the files future agents read.
+`agents:reflect` runs only when the user invokes it by name, and routes what a session taught to the files and checks future agents read.
 
 Codex and other agents don't read Claude Code plugins. To use the skills there, copy them in with `bunx skills add josefaidt/skills`, as the skills repository's README describes.
 
